@@ -38,6 +38,10 @@ export const Route = createRootRoute({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "LingoFlow — Translate together, deliver faster" },
+      { name: "twitter:description", content: "Collaborative translation platform with real-time editing, AI suggestions, and seamless client approvals." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/5c1f8924-7d6e-4097-90ed-dd636ccaf4f7/id-preview-a8dff087--2a0011c8-1a53-4527-90c4-aa56a29e738a.lovable.app-1776606864635.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/5c1f8924-7d6e-4097-90ed-dd636ccaf4f7/id-preview-a8dff087--2a0011c8-1a53-4527-90c4-aa56a29e738a.lovable.app-1776606864635.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
