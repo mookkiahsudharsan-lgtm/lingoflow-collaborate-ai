@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ArrowRight, Sparkles, Users, FileCheck2, FolderKanban, Languages, Zap, Check } from "lucide-react";
-import heroImage from "@/assets/hero-visual.jpg";
+import heroImage from "@/assets/hero-visual.png";
 
 export const Route = createFileRoute("/")({
   component: Landing,
